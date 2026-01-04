@@ -1,24 +1,61 @@
-from pydantic import BaseModel
-from typing import Optional
+from pydantic import BaseModel, Field
+from typing import Optional, List
+from datetime import datetime
 
 
-class TaskCreate(BaseModel):
-    title: str
-    description: Optional[str] = None
-    status: str = "todo"
+class TaskBase(BaseModel):
+    title: str = Field(..., min_length=1, max_length=200)
+    description: Optional[str] = Field(None, max_length=1000)
+    status: Optional[str] = Field("todo", pattern="^(todo|in_progress|done)$")
 
 
-class TaskUpdate(BaseModel):
-    title: Optional[str] = None
-    description: Optional[str] = None
-    status: Optional[str] = None
+class TaskCreate(TaskBase):
+    pass
 
 
-class TaskResponse(BaseModel):
+class TaskUpdate(TaskBase):
+    title: Optional[str] = Field(None, min_length=1, max_length=200)
+    description: Optional[str] = Field(None, max_length=1000)
+
+
+class TaskPatch(BaseModel):
+    title: Optional[str] = Field(None, min_length=1, max_length=200)
+    description: Optional[str] = Field(None, max_length=1000)
+    status: Optional[str] = Field(None, pattern="^(todo|in_progress|done)$")
+
+
+class Task(TaskBase):
     id: int
-    title: str
-    description: Optional[str]
-    status: str
+    created_at: datetime
+    updated_at: Optional[datetime]
 
     class Config:
         from_attributes = True
+
+
+class UserBase(BaseModel):
+    username: str = Field(..., min_length=3, max_length=50)
+    email: Optional[str] = Field(None, max_length=100)
+    full_name: Optional[str] = Field(None, max_length=100)
+
+
+class UserCreate(UserBase):
+    password: str = Field(..., min_length=6)
+
+
+class User(UserBase):
+    id: int
+    disabled: bool
+    created_at: datetime
+
+    class Config:
+        from_attributes = True
+
+
+class Token(BaseModel):
+    access_token: str
+    token_type: str
+
+
+class TokenData(BaseModel):
+    username: Optional[str] = None
