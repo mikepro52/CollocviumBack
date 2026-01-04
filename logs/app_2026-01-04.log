@@ -1,0 +1,926 @@
+2026-01-04 22:17:58 | INFO     | app.logger:setup_logger:64 - ✅ Logger initialized successfully
+2026-01-04 22:17:58 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:20:13 | INFO     | app.logger:setup_logger:64 - ✅ Logger initialized successfully
+2026-01-04 22:20:13 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:20:14 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:20:24 | INFO     | app.middleware:log_requests_middleware:9 - → GET /docs from 127.0.0.1
+2026-01-04 22:20:24 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /docs - Status: 200 - Time: 0.006s
+2026-01-04 22:20:25 | INFO     | app.middleware:log_requests_middleware:9 - → GET /openapi.json from 127.0.0.1
+2026-01-04 22:20:25 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /openapi.json - Status: 200 - Time: 0.011s
+2026-01-04 22:21:08 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from 127.0.0.1
+2026-01-04 22:21:08 | DEBUG    | app.database:get_db:24 - Database session created
+2026-01-04 22:21:08 | DEBUG    | app.database:get_db:29 - Database session closed
+2026-01-04 22:21:08 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 401 - Time: 0.008s
+2026-01-04 22:21:09 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from 127.0.0.1
+2026-01-04 22:21:09 | DEBUG    | app.database:get_db:24 - Database session created
+2026-01-04 22:21:09 | DEBUG    | app.database:get_db:29 - Database session closed
+2026-01-04 22:21:09 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 401 - Time: 0.015s
+2026-01-04 22:22:03 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from 127.0.0.1
+2026-01-04 22:22:03 | DEBUG    | app.database:get_db:24 - Database session created
+2026-01-04 22:22:03 | DEBUG    | app.database:get_db:29 - Database session closed
+2026-01-04 22:22:03 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 422 - Time: 0.012s
+2026-01-04 22:24:40 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:24:40 | INFO     | app.logger:setup_logger:64 - ✅ Logger initialized successfully
+2026-01-04 22:24:41 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:24:41 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:24:45 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:43 | INFO     | app.logger:setup_logger:64 - ✅ Logger initialized successfully
+2026-01-04 22:28:43 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:28:44 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:44 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:44 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:44 | INFO     | app.routers.auth:register:20 - Registering new user: newuser
+2026-01-04 22:28:44 | DEBUG    | app.crud:create_user:84 - Creating user in database: newuser
+2026-01-04 22:28:44 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.000s
+2026-01-04 22:28:45 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:45 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:45 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:45 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:45 | INFO     | app.routers.auth:register:20 - Registering new user: duplicate
+2026-01-04 22:28:45 | DEBUG    | app.crud:create_user:84 - Creating user in database: duplicate
+2026-01-04 22:28:45 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.018s
+2026-01-04 22:28:45 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:45 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:45 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:45 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:45 | INFO     | app.routers.auth:register:20 - Registering new user: loginuser
+2026-01-04 22:28:45 | DEBUG    | app.crud:create_user:84 - Creating user in database: loginuser
+2026-01-04 22:28:45 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.007s
+2026-01-04 22:28:46 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:46 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:46 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:46 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:46 | INFO     | app.routers.auth:register:20 - Registering new user: loginuser2
+2026-01-04 22:28:46 | DEBUG    | app.crud:create_user:84 - Creating user in database: loginuser2
+2026-01-04 22:28:46 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.018s
+2026-01-04 22:28:46 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:46 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:46 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:46 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:28:46 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/token - Error: login_for_access_token() missing 1 required positional argument: 'request' - Time: 0.004s
+2026-01-04 22:28:46 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:46 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:46 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:46 | INFO     | app.middleware:log_requests_middleware:9 - → GET /auth/me from testclient
+2026-01-04 22:28:46 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /auth/me - Status: 401 - Time: 0.000s
+2026-01-04 22:28:46 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:46 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:46 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:46 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:46 | INFO     | app.routers.auth:register:20 - Registering new user: testuser
+2026-01-04 22:28:46 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:28:46 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.012s
+2026-01-04 22:28:46 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:46 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:28:46 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 22:28:46 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 22:28:46 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:28:46 | DEBUG    | app.cache:get:34 - Cache MISS: nonexistent
+2026-01-04 22:28:46 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=1s)
+2026-01-04 22:28:46 | DEBUG    | app.cache:set:21 - Cache SET: temp (size: 1/10)
+2026-01-04 22:28:48 | DEBUG    | app.cache:get:34 - Cache MISS: temp
+2026-01-04 22:28:48 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 22:28:48 | DEBUG    | app.cache:delete:45 - Cache DELETE: key1
+2026-01-04 22:28:48 | DEBUG    | app.cache:get:34 - Cache MISS: key1
+2026-01-04 22:28:48 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: task_1 (size: 1/10)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: task_2 (size: 2/10)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: user_1 (size: 3/10)
+2026-01-04 22:28:48 | DEBUG    | app.cache:delete_pattern:65 - Cache DELETE PATTERN: 'task_' - 2 keys deleted
+2026-01-04 22:28:48 | DEBUG    | app.cache:get:34 - Cache MISS: task_1
+2026-01-04 22:28:48 | DEBUG    | app.cache:get:34 - Cache MISS: task_2
+2026-01-04 22:28:48 | DEBUG    | app.cache:get:30 - Cache HIT: user_1
+2026-01-04 22:28:48 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: key0 (size: 1/10)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 2/10)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: key2 (size: 3/10)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: key3 (size: 4/10)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: key4 (size: 5/10)
+2026-01-04 22:28:48 | INFO     | app.cache:clear:76 - Cache CLEARED: 5 items removed
+2026-01-04 22:28:48 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=3, ttl=10s)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/3)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: key2 (size: 2/3)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: key3 (size: 3/3)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: key4 (size: 3/3)
+2026-01-04 22:28:48 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 22:28:48 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 22:28:48 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 22:28:48 | DEBUG    | app.cache:get:34 - Cache MISS: key2
+2026-01-04 22:28:48 | DEBUG    | app.cache:delete:45 - Cache DELETE: key1
+2026-01-04 22:28:48 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:28:48 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=100, ttl=300s)
+2026-01-04 22:28:48 | DEBUG    | app.cache:set:21 - Cache SET: test (size: 1/100)
+2026-01-04 22:28:48 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:48 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:48 | INFO     | app.middleware:log_requests_middleware:9 - → GET /health/ from testclient
+2026-01-04 22:28:48 | INFO     | app.routers.health:health_check:13 - Health check requested
+2026-01-04 22:28:48 | DEBUG    | app.routers.health:health_check:18 - Database connection OK
+2026-01-04 22:28:48 | DEBUG    | app.routers.health:health_check:26 - Cache status: healthy
+2026-01-04 22:28:48 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /health/ - Status: 200 - Time: 0.000s
+2026-01-04 22:28:48 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:48 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:48 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:48 | INFO     | app.middleware:log_requests_middleware:9 - → GET /health/cache-stats from testclient
+2026-01-04 22:28:48 | INFO     | app.routers.health:get_cache_stats:46 - Cache statistics requested
+2026-01-04 22:28:48 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /health/cache-stats - Status: 200 - Time: 0.016s
+2026-01-04 22:28:48 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:48 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:48 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:48 | INFO     | app.middleware:log_requests_middleware:9 - → POST /health/cache-clear from testclient
+2026-01-04 22:28:48 | WARNING  | app.routers.health:clear_cache:57 - Cache clear requested
+2026-01-04 22:28:48 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:48 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /health/cache-clear - Status: 200 - Time: 0.000s
+2026-01-04 22:28:48 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:48 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:48 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:48 | INFO     | app.middleware:log_requests_middleware:9 - → GET /health/metrics from testclient
+2026-01-04 22:28:48 | INFO     | app.routers.health:get_metrics:68 - Metrics requested
+2026-01-04 22:28:48 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /health/metrics - Status: 200 - Time: 0.000s
+2026-01-04 22:28:48 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:48 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:48 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:48 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:48 | INFO     | app.routers.auth:register:20 - Registering new user: testuser
+2026-01-04 22:28:48 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:28:48 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:28:48 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:48 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:48 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:48 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 22:28:48 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 401 - Time: 0.000s
+2026-01-04 22:28:48 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:49 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:49 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:49 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:49 | INFO     | app.routers.auth:register:20 - Registering new user: testuser
+2026-01-04 22:28:49 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:28:49 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:28:49 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:49 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:49 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:49 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:49 | INFO     | app.routers.auth:register:20 - Registering new user: testuser
+2026-01-04 22:28:49 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:28:49 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.017s
+2026-01-04 22:28:49 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:49 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:49 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:49 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:49 | INFO     | app.routers.auth:register:20 - Registering new user: testuser
+2026-01-04 22:28:49 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:28:49 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:28:49 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:49 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:49 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:49 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:49 | INFO     | app.routers.auth:register:20 - Registering new user: testuser
+2026-01-04 22:28:49 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:28:49 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.000s
+2026-01-04 22:28:50 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:50 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:50 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:50 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:50 | INFO     | app.routers.auth:register:20 - Registering new user: testuser
+2026-01-04 22:28:50 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:28:50 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.000s
+2026-01-04 22:28:50 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:50 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:50 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:50 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:50 | INFO     | app.routers.auth:register:20 - Registering new user: testuser
+2026-01-04 22:28:50 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:28:50 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.000s
+2026-01-04 22:28:50 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:50 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:50 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:50 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:50 | INFO     | app.routers.auth:register:20 - Registering new user: testuser
+2026-01-04 22:28:50 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:28:50 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.000s
+2026-01-04 22:28:51 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:51 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:51 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:51 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:51 | INFO     | app.routers.auth:register:20 - Registering new user: testuser
+2026-01-04 22:28:51 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:28:51 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:28:51 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:51 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:51 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:51 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:51 | INFO     | app.routers.auth:register:20 - Registering new user: testuser
+2026-01-04 22:28:51 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:28:51 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.000s
+2026-01-04 22:28:51 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:28:51 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:28:51 | INFO     | app.main:startup:32 - 🚀 Application starting up...
+2026-01-04 22:28:51 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:28:51 | INFO     | app.routers.auth:register:20 - Registering new user: testuser
+2026-01-04 22:28:51 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:28:51 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:28:52 | INFO     | app.main:shutdown:36 - 🛑 Application shutting down...
+2026-01-04 22:34:47 | INFO     | app.logger:setup_logger:64 - ✅ Logger initialized successfully
+2026-01-04 22:34:47 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:34:48 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:48 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:48 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:48 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:48 | INFO     | app.main:lifespan:24 - Backup created: todo_backup_1767555288.db
+2026-01-04 22:34:48 | INFO     | app.main:lifespan:27 - ✅ New database created successfully
+2026-01-04 22:34:48 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:48 | INFO     | app.routers.auth:register:14 - Registering new user: newuser
+2026-01-04 22:34:48 | DEBUG    | app.crud:create_user:84 - Creating user in database: newuser
+2026-01-04 22:34:48 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.046s
+2026-01-04 22:34:49 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:49 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:49 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:49 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:49 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:49 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555289.db'
+2026-01-04 22:34:49 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:49 | INFO     | app.routers.auth:register:14 - Registering new user: duplicate
+2026-01-04 22:34:49 | DEBUG    | app.crud:create_user:84 - Creating user in database: duplicate
+2026-01-04 22:34:49 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:49 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:49 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:49 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:49 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:49 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:49 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555289.db'
+2026-01-04 22:34:49 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:49 | INFO     | app.routers.auth:register:14 - Registering new user: loginuser
+2026-01-04 22:34:49 | DEBUG    | app.crud:create_user:84 - Creating user in database: loginuser
+2026-01-04 22:34:49 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.032s
+2026-01-04 22:34:50 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:50 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:50 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:50 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:50 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:50 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555290.db'
+2026-01-04 22:34:50 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:50 | INFO     | app.routers.auth:register:14 - Registering new user: loginuser2
+2026-01-04 22:34:50 | DEBUG    | app.crud:create_user:84 - Creating user in database: loginuser2
+2026-01-04 22:34:50 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:50 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:50 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:50 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:50 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:50 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:50 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555290.db'
+2026-01-04 22:34:50 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:34:50 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: nonexistent
+2026-01-04 22:34:50 | WARNING  | app.routers.auth:login_for_access_token:28 - Failed login for user: nonexistent
+2026-01-04 22:34:50 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 401 - Time: 0.016s
+2026-01-04 22:34:50 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:51 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:51 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:51 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:51 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:51 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555291.db'
+2026-01-04 22:34:51 | INFO     | app.middleware:log_requests_middleware:9 - → GET /auth/me from testclient
+2026-01-04 22:34:51 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /auth/me - Status: 401 - Time: 0.004s
+2026-01-04 22:34:51 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:51 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:51 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:51 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:51 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:51 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555291.db'
+2026-01-04 22:34:51 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:51 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:34:51 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:34:51 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:51 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:51 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:34:51 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 22:34:51 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 22:34:51 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:34:51 | DEBUG    | app.cache:get:34 - Cache MISS: nonexistent
+2026-01-04 22:34:51 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=1s)
+2026-01-04 22:34:51 | DEBUG    | app.cache:set:21 - Cache SET: temp (size: 1/10)
+2026-01-04 22:34:53 | DEBUG    | app.cache:get:34 - Cache MISS: temp
+2026-01-04 22:34:53 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 22:34:53 | DEBUG    | app.cache:delete:45 - Cache DELETE: key1
+2026-01-04 22:34:53 | DEBUG    | app.cache:get:34 - Cache MISS: key1
+2026-01-04 22:34:53 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: task_1 (size: 1/10)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: task_2 (size: 2/10)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: user_1 (size: 3/10)
+2026-01-04 22:34:53 | DEBUG    | app.cache:delete_pattern:65 - Cache DELETE PATTERN: 'task_' - 2 keys deleted
+2026-01-04 22:34:53 | DEBUG    | app.cache:get:34 - Cache MISS: task_1
+2026-01-04 22:34:53 | DEBUG    | app.cache:get:34 - Cache MISS: task_2
+2026-01-04 22:34:53 | DEBUG    | app.cache:get:30 - Cache HIT: user_1
+2026-01-04 22:34:53 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: key0 (size: 1/10)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 2/10)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: key2 (size: 3/10)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: key3 (size: 4/10)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: key4 (size: 5/10)
+2026-01-04 22:34:53 | INFO     | app.cache:clear:76 - Cache CLEARED: 5 items removed
+2026-01-04 22:34:53 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=3, ttl=10s)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/3)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: key2 (size: 2/3)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: key3 (size: 3/3)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: key4 (size: 3/3)
+2026-01-04 22:34:53 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 22:34:53 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 22:34:53 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 22:34:53 | DEBUG    | app.cache:get:34 - Cache MISS: key2
+2026-01-04 22:34:53 | DEBUG    | app.cache:delete:45 - Cache DELETE: key1
+2026-01-04 22:34:53 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:34:53 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=100, ttl=300s)
+2026-01-04 22:34:53 | DEBUG    | app.cache:set:21 - Cache SET: test (size: 1/100)
+2026-01-04 22:34:53 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:53 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:53 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:53 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:53 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555293.db'
+2026-01-04 22:34:53 | INFO     | app.middleware:log_requests_middleware:9 - → GET /health/ from testclient
+2026-01-04 22:34:53 | INFO     | app.routers.health:health_check:13 - Health check requested
+2026-01-04 22:34:53 | DEBUG    | app.routers.health:health_check:18 - Database connection OK
+2026-01-04 22:34:53 | DEBUG    | app.routers.health:health_check:26 - Cache status: healthy
+2026-01-04 22:34:53 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /health/ - Status: 200 - Time: 0.000s
+2026-01-04 22:34:53 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:53 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:53 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:53 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:53 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:53 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555293.db'
+2026-01-04 22:34:53 | INFO     | app.middleware:log_requests_middleware:9 - → GET /health/cache-stats from testclient
+2026-01-04 22:34:53 | INFO     | app.routers.health:get_cache_stats:46 - Cache statistics requested
+2026-01-04 22:34:53 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /health/cache-stats - Status: 200 - Time: 0.000s
+2026-01-04 22:34:53 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:53 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:53 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:53 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:53 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:53 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555293.db'
+2026-01-04 22:34:53 | INFO     | app.middleware:log_requests_middleware:9 - → POST /health/cache-clear from testclient
+2026-01-04 22:34:53 | WARNING  | app.routers.health:clear_cache:57 - Cache clear requested
+2026-01-04 22:34:53 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:53 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /health/cache-clear - Status: 200 - Time: 0.016s
+2026-01-04 22:34:53 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:53 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:53 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:53 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:53 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:53 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555293.db'
+2026-01-04 22:34:53 | INFO     | app.middleware:log_requests_middleware:9 - → GET /health/metrics from testclient
+2026-01-04 22:34:53 | INFO     | app.routers.health:get_metrics:68 - Metrics requested
+2026-01-04 22:34:53 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /health/metrics - Status: 200 - Time: 0.000s
+2026-01-04 22:34:53 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:53 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:53 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:53 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:53 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:53 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555293.db'
+2026-01-04 22:34:53 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:53 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:34:53 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:34:53 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.048s
+2026-01-04 22:34:54 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:54 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:54 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:54 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:54 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:54 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555294.db'
+2026-01-04 22:34:54 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 22:34:54 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 401 - Time: 0.000s
+2026-01-04 22:34:54 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:54 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:54 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:54 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:54 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:54 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555294.db'
+2026-01-04 22:34:54 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:54 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:34:54 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:34:54 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:55 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:55 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:55 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:55 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:55 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:55 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555295.db'
+2026-01-04 22:34:55 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:55 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:34:55 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:34:55 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:56 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:56 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:56 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:56 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:56 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:56 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555296.db'
+2026-01-04 22:34:56 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:56 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:34:56 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:34:56 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:56 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:56 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:56 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:56 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:56 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:56 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555296.db'
+2026-01-04 22:34:56 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:56 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:34:56 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:34:56 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.032s
+2026-01-04 22:34:57 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:57 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:57 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:57 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:57 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:57 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555297.db'
+2026-01-04 22:34:57 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:57 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:34:57 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:34:57 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:58 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:58 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:58 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:58 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:58 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:58 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555298.db'
+2026-01-04 22:34:58 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:58 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:34:58 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:34:58 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:58 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:58 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:58 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:58 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:58 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:58 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555298.db'
+2026-01-04 22:34:58 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:58 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:34:58 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:34:58 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:59 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:59 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:59 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:59 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:59 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:59 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555299.db'
+2026-01-04 22:34:59 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:59 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:34:59 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:34:59 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:59 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:34:59 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:34:59 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:34:59 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:59 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:34:59 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555299.db'
+2026-01-04 22:34:59 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:34:59 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:34:59 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:34:59 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:35:00 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:35:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:35:00 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:35:00 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:35:00 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:35:00 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555300.db'
+2026-01-04 22:35:00 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:35:00 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:35:00 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:35:00 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:35:01 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:35:52 | INFO     | app.logger:setup_logger:64 - ✅ Logger initialized successfully
+2026-01-04 22:35:53 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:35:53 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:35:53 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:35:53 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:35:53 | INFO     | app.main:lifespan:24 - Backup created: todo_backup_1767555353.db
+2026-01-04 22:35:53 | INFO     | app.main:lifespan:27 - ✅ New database created successfully
+2026-01-04 22:36:00 | INFO     | app.middleware:log_requests_middleware:9 - → GET /docs from 127.0.0.1
+2026-01-04 22:36:00 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /docs - Status: 200 - Time: 0.004s
+2026-01-04 22:36:01 | INFO     | app.middleware:log_requests_middleware:9 - → GET /openapi.json from 127.0.0.1
+2026-01-04 22:36:01 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /openapi.json - Status: 200 - Time: 0.055s
+2026-01-04 22:36:33 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from 127.0.0.1
+2026-01-04 22:36:33 | DEBUG    | app.database:get_db:23 - Database session created
+2026-01-04 22:36:33 | DEBUG    | app.database:get_db:28 - Database session closed
+2026-01-04 22:36:33 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 401 - Time: 0.018s
+2026-01-04 22:36:34 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from 127.0.0.1
+2026-01-04 22:36:34 | DEBUG    | app.database:get_db:23 - Database session created
+2026-01-04 22:36:34 | DEBUG    | app.database:get_db:28 - Database session closed
+2026-01-04 22:36:34 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 401 - Time: 0.021s
+2026-01-04 22:37:33 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from 127.0.0.1
+2026-01-04 22:37:33 | DEBUG    | app.database:get_db:23 - Database session created
+2026-01-04 22:37:33 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: Mikhail
+2026-01-04 22:37:33 | WARNING  | app.routers.auth:login_for_access_token:28 - Failed login for user: Mikhail
+2026-01-04 22:37:33 | DEBUG    | app.database:get_db:28 - Database session closed
+2026-01-04 22:37:33 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 401 - Time: 0.094s
+2026-01-04 22:37:45 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from 127.0.0.1
+2026-01-04 22:37:45 | DEBUG    | app.database:get_db:23 - Database session created
+2026-01-04 22:37:45 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: Mikhail
+2026-01-04 22:37:45 | WARNING  | app.routers.auth:login_for_access_token:28 - Failed login for user: Mikhail
+2026-01-04 22:37:45 | DEBUG    | app.database:get_db:28 - Database session closed
+2026-01-04 22:37:45 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 401 - Time: 0.053s
+2026-01-04 22:38:03 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from 127.0.0.1
+2026-01-04 22:38:04 | DEBUG    | app.database:get_db:23 - Database session created
+2026-01-04 22:38:04 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: mikhail
+2026-01-04 22:38:04 | WARNING  | app.routers.auth:login_for_access_token:28 - Failed login for user: mikhail
+2026-01-04 22:38:04 | DEBUG    | app.database:get_db:28 - Database session closed
+2026-01-04 22:38:04 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 401 - Time: 0.071s
+2026-01-04 22:40:19 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from 127.0.0.1
+2026-01-04 22:40:19 | DEBUG    | app.database:get_db:23 - Database session created
+2026-01-04 22:40:19 | INFO     | app.routers.auth:register:14 - Registering new user: test
+2026-01-04 22:40:19 | DEBUG    | app.crud:create_user:84 - Creating user in database: test
+2026-01-04 22:40:19 | DEBUG    | app.database:get_db:28 - Database session closed
+2026-01-04 22:40:19 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.102s
+2026-01-04 22:40:40 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:40:59 | INFO     | app.logger:setup_logger:64 - ✅ Logger initialized successfully
+2026-01-04 22:40:59 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:41:00 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:41:00 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:41:00 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:41:00 | INFO     | app.main:lifespan:24 - Backup created: todo_backup_1767555660.db
+2026-01-04 22:41:00 | INFO     | app.main:lifespan:27 - ✅ New database created successfully
+2026-01-04 22:41:06 | INFO     | app.middleware:log_requests_middleware:9 - → GET /docs from 127.0.0.1
+2026-01-04 22:41:06 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /docs - Status: 200 - Time: 0.016s
+2026-01-04 22:41:07 | INFO     | app.middleware:log_requests_middleware:9 - → GET /openapi.json from 127.0.0.1
+2026-01-04 22:41:07 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /openapi.json - Status: 200 - Time: 0.061s
+2026-01-04 22:41:23 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from 127.0.0.1
+2026-01-04 22:41:23 | DEBUG    | app.database:get_db:23 - Database session created
+2026-01-04 22:41:23 | INFO     | app.routers.auth:register:14 - Registering new user: test
+2026-01-04 22:41:23 | DEBUG    | app.crud:create_user:84 - Creating user in database: test
+2026-01-04 22:41:23 | DEBUG    | app.database:get_db:28 - Database session closed
+2026-01-04 22:41:23 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.087s
+2026-01-04 22:43:03 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:43:08 | INFO     | app.logger:setup_logger:64 - ✅ Logger initialized successfully
+2026-01-04 22:43:10 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:43:10 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:43:10 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:43:10 | WARNING  | app.main:lifespan:18 - Trying to create new database...
+2026-01-04 22:43:10 | INFO     | app.main:lifespan:24 - Backup created: todo_backup_1767555790.db
+2026-01-04 22:43:11 | INFO     | app.main:lifespan:27 - ✅ New database created successfully
+2026-01-04 22:43:17 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:43:22 | INFO     | app.logger:setup_logger:64 - ✅ Logger initialized successfully
+2026-01-04 22:43:24 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:43:24 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:43:24 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:43:45 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:44:16 | INFO     | app.logger:setup_logger:64 - ✅ Logger initialized successfully
+2026-01-04 22:44:16 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:44:16 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:44:16 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:44:24 | INFO     | app.middleware:log_requests_middleware:9 - → GET /docs from 127.0.0.1
+2026-01-04 22:44:24 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /docs - Status: 200 - Time: 0.005s
+2026-01-04 22:44:24 | INFO     | app.middleware:log_requests_middleware:9 - → GET /openapi.json from 127.0.0.1
+2026-01-04 22:44:24 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /openapi.json - Status: 200 - Time: 0.056s
+2026-01-04 22:45:52 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from 127.0.0.1
+2026-01-04 22:45:52 | DEBUG    | app.database:get_db:23 - Database session created
+2026-01-04 22:45:52 | INFO     | app.routers.auth:register:14 - Registering new user: alex
+2026-01-04 22:45:52 | DEBUG    | app.crud:create_user:84 - Creating user in database: alex
+2026-01-04 22:45:54 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:45:54 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 1.934s
+2026-01-04 22:45:54 | DEBUG    | app.database:get_db:28 - Database session closed
+2026-01-04 22:46:49 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from 127.0.0.1
+2026-01-04 22:46:49 | DEBUG    | app.database:get_db:23 - Database session created
+2026-01-04 22:46:49 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: alex
+2026-01-04 22:46:51 | DEBUG    | app.routers.auth:login_for_access_token:38 - User alex logged in successfully
+2026-01-04 22:46:51 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 1.865s
+2026-01-04 22:46:51 | DEBUG    | app.database:get_db:28 - Database session closed
+2026-01-04 22:50:36 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from 127.0.0.1
+2026-01-04 22:50:36 | DEBUG    | app.database:get_db:23 - Database session created
+2026-01-04 22:50:36 | DEBUG    | app.database:get_db:28 - Database session closed
+2026-01-04 22:50:36 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 422 - Time: 0.018s
+2026-01-04 22:50:57 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from 127.0.0.1
+2026-01-04 22:50:57 | DEBUG    | app.database:get_db:23 - Database session created
+2026-01-04 22:50:57 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: alex
+2026-01-04 22:50:59 | DEBUG    | app.routers.auth:login_for_access_token:38 - User alex logged in successfully
+2026-01-04 22:50:59 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 1.809s
+2026-01-04 22:50:59 | DEBUG    | app.database:get_db:28 - Database session closed
+2026-01-04 22:51:32 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from 127.0.0.1
+2026-01-04 22:51:32 | DEBUG    | app.database:get_db:23 - Database session created
+2026-01-04 22:51:32 | DEBUG    | app.database:get_db:28 - Database session closed
+2026-01-04 22:51:32 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.013s
+2026-01-04 22:52:12 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:48 | INFO     | app.logger:setup_logger:64 - ✅ Logger initialized successfully
+2026-01-04 22:52:48 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:52:48 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:48 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:48 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:48 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:52:48 | INFO     | app.routers.auth:register:14 - Registering new user: newuser
+2026-01-04 22:52:48 | DEBUG    | app.crud:create_user:84 - Creating user in database: newuser
+2026-01-04 22:52:49 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:52:49 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.694s
+2026-01-04 22:52:49 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:49 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:49 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:49 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:49 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:52:49 | INFO     | app.routers.auth:register:14 - Registering new user: duplicate
+2026-01-04 22:52:49 | DEBUG    | app.crud:create_user:84 - Creating user in database: duplicate
+2026-01-04 22:52:49 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:52:49 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.502s
+2026-01-04 22:52:49 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:52:49 | INFO     | app.routers.auth:register:14 - Registering new user: duplicate
+2026-01-04 22:52:49 | WARNING  | app.routers.auth:register:17 - Username duplicate already registered
+2026-01-04 22:52:49 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 400 - Time: 0.016s
+2026-01-04 22:52:49 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:49 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:49 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:49 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:49 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:52:49 | INFO     | app.routers.auth:register:14 - Registering new user: loginuser
+2026-01-04 22:52:49 | DEBUG    | app.crud:create_user:84 - Creating user in database: loginuser
+2026-01-04 22:52:50 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:52:50 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.520s
+2026-01-04 22:52:50 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:52:50 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: loginuser
+2026-01-04 22:52:50 | DEBUG    | app.routers.auth:login_for_access_token:38 - User loginuser logged in successfully
+2026-01-04 22:52:50 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.450s
+2026-01-04 22:52:50 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:50 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:50 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:50 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:50 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:52:50 | INFO     | app.routers.auth:register:14 - Registering new user: loginuser2
+2026-01-04 22:52:50 | DEBUG    | app.crud:create_user:84 - Creating user in database: loginuser2
+2026-01-04 22:52:51 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:52:51 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.475s
+2026-01-04 22:52:51 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:52:51 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: loginuser2
+2026-01-04 22:52:51 | WARNING  | app.routers.auth:login_for_access_token:28 - Failed login for user: loginuser2
+2026-01-04 22:52:51 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 401 - Time: 0.431s
+2026-01-04 22:52:51 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:51 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:51 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:51 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:51 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:52:51 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: nonexistent
+2026-01-04 22:52:51 | WARNING  | app.routers.auth:login_for_access_token:28 - Failed login for user: nonexistent
+2026-01-04 22:52:51 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 401 - Time: 0.016s
+2026-01-04 22:52:51 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:51 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:51 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:51 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:51 | INFO     | app.middleware:log_requests_middleware:9 - → GET /auth/me from testclient
+2026-01-04 22:52:51 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /auth/me - Status: 401 - Time: 0.000s
+2026-01-04 22:52:51 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:51 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:51 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:51 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:51 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:52:51 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:52:51 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:52:52 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:52:52 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.520s
+2026-01-04 22:52:52 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:52:52 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: testuser
+2026-01-04 22:52:52 | DEBUG    | app.routers.auth:login_for_access_token:38 - User testuser logged in successfully
+2026-01-04 22:52:52 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.448s
+2026-01-04 22:52:52 | INFO     | app.middleware:log_requests_middleware:9 - → GET /auth/me from testclient
+2026-01-04 22:52:52 | DEBUG    | app.routers.auth:read_users_me:43 - Fetching current user: testuser
+2026-01-04 22:52:52 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /auth/me - Status: 200 - Time: 0.000s
+2026-01-04 22:52:52 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:52 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:52:52 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 22:52:52 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 22:52:52 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:52:52 | DEBUG    | app.cache:get:34 - Cache MISS: nonexistent
+2026-01-04 22:52:52 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=1s)
+2026-01-04 22:52:52 | DEBUG    | app.cache:set:21 - Cache SET: temp (size: 1/10)
+2026-01-04 22:52:54 | DEBUG    | app.cache:get:34 - Cache MISS: temp
+2026-01-04 22:52:54 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 22:52:54 | DEBUG    | app.cache:delete:45 - Cache DELETE: key1
+2026-01-04 22:52:54 | DEBUG    | app.cache:get:34 - Cache MISS: key1
+2026-01-04 22:52:54 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: task_1 (size: 1/10)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: task_2 (size: 2/10)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: user_1 (size: 3/10)
+2026-01-04 22:52:54 | DEBUG    | app.cache:delete_pattern:65 - Cache DELETE PATTERN: 'task_' - 2 keys deleted
+2026-01-04 22:52:54 | DEBUG    | app.cache:get:34 - Cache MISS: task_1
+2026-01-04 22:52:54 | DEBUG    | app.cache:get:34 - Cache MISS: task_2
+2026-01-04 22:52:54 | DEBUG    | app.cache:get:30 - Cache HIT: user_1
+2026-01-04 22:52:54 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: key0 (size: 1/10)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 2/10)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: key2 (size: 3/10)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: key3 (size: 4/10)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: key4 (size: 5/10)
+2026-01-04 22:52:54 | INFO     | app.cache:clear:76 - Cache CLEARED: 5 items removed
+2026-01-04 22:52:54 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=3, ttl=10s)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/3)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: key2 (size: 2/3)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: key3 (size: 3/3)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: key4 (size: 3/3)
+2026-01-04 22:52:54 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 22:52:54 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 22:52:54 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 22:52:54 | DEBUG    | app.cache:get:34 - Cache MISS: key2
+2026-01-04 22:52:54 | DEBUG    | app.cache:delete:45 - Cache DELETE: key1
+2026-01-04 22:52:54 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 22:52:54 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=100, ttl=300s)
+2026-01-04 22:52:54 | DEBUG    | app.cache:set:21 - Cache SET: test (size: 1/100)
+2026-01-04 22:52:54 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:54 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:54 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:54 | INFO     | app.middleware:log_requests_middleware:9 - → GET /health/ from testclient
+2026-01-04 22:52:54 | INFO     | app.routers.health:health_check:13 - Health check requested
+2026-01-04 22:52:54 | DEBUG    | app.routers.health:health_check:18 - Database connection OK
+2026-01-04 22:52:54 | DEBUG    | app.routers.health:health_check:26 - Cache status: healthy
+2026-01-04 22:52:54 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /health/ - Status: 200 - Time: 0.000s
+2026-01-04 22:52:54 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:54 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:54 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:54 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:54 | INFO     | app.middleware:log_requests_middleware:9 - → GET /health/cache-stats from testclient
+2026-01-04 22:52:54 | INFO     | app.routers.health:get_cache_stats:46 - Cache statistics requested
+2026-01-04 22:52:54 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /health/cache-stats - Status: 200 - Time: 0.011s
+2026-01-04 22:52:54 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:54 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:54 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:54 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:54 | INFO     | app.middleware:log_requests_middleware:9 - → POST /health/cache-clear from testclient
+2026-01-04 22:52:54 | WARNING  | app.routers.health:clear_cache:57 - Cache clear requested
+2026-01-04 22:52:54 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:54 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /health/cache-clear - Status: 200 - Time: 0.012s
+2026-01-04 22:52:54 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:54 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:54 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:54 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:54 | INFO     | app.middleware:log_requests_middleware:9 - → GET /health/metrics from testclient
+2026-01-04 22:52:54 | INFO     | app.routers.health:get_metrics:68 - Metrics requested
+2026-01-04 22:52:54 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /health/metrics - Status: 200 - Time: 0.016s
+2026-01-04 22:52:54 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:55 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:55 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:55 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:55 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:52:55 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:52:55 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:52:55 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:52:55 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.492s
+2026-01-04 22:52:55 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:52:55 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: testuser
+2026-01-04 22:52:56 | DEBUG    | app.routers.auth:login_for_access_token:38 - User testuser logged in successfully
+2026-01-04 22:52:56 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.510s
+2026-01-04 22:52:56 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 22:52:56 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:52:56 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:56 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:56 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:56 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:56 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 22:52:56 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 401 - Time: 0.016s
+2026-01-04 22:52:56 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:56 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:56 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:56 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:56 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:52:56 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:52:56 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:52:57 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:52:57 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.521s
+2026-01-04 22:52:57 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:52:57 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: testuser
+2026-01-04 22:52:57 | DEBUG    | app.routers.auth:login_for_access_token:38 - User testuser logged in successfully
+2026-01-04 22:52:57 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.541s
+2026-01-04 22:52:57 | INFO     | app.middleware:log_requests_middleware:9 - → GET /tasks/ from testclient
+2026-01-04 22:52:57 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ GET /tasks/ - Error: read_tasks() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:52:57 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:57 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:57 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:57 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:57 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:52:57 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:52:57 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:52:58 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:52:58 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.558s
+2026-01-04 22:52:58 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:52:58 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: testuser
+2026-01-04 22:52:59 | DEBUG    | app.routers.auth:login_for_access_token:38 - User testuser logged in successfully
+2026-01-04 22:52:59 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.651s
+2026-01-04 22:52:59 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 22:52:59 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:52:59 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:52:59 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:52:59 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:52:59 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:52:59 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:52:59 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:52:59 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:53:00 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:53:00 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.522s
+2026-01-04 22:53:00 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:53:00 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: testuser
+2026-01-04 22:53:00 | DEBUG    | app.routers.auth:login_for_access_token:38 - User testuser logged in successfully
+2026-01-04 22:53:00 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.509s
+2026-01-04 22:53:00 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 22:53:00 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:00 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:53:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:53:00 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:53:00 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:53:00 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:53:00 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:53:00 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:53:01 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:53:01 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.508s
+2026-01-04 22:53:01 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:53:01 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: testuser
+2026-01-04 22:53:01 | DEBUG    | app.routers.auth:login_for_access_token:38 - User testuser logged in successfully
+2026-01-04 22:53:01 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.508s
+2026-01-04 22:53:01 | INFO     | app.middleware:log_requests_middleware:9 - → GET /tasks/999 from testclient
+2026-01-04 22:53:01 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ GET /tasks/999 - Error: read_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:02 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:53:02 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:53:02 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:53:02 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:53:02 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:53:02 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:53:02 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:53:02 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:53:02 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.491s
+2026-01-04 22:53:02 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:53:02 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: testuser
+2026-01-04 22:53:03 | DEBUG    | app.routers.auth:login_for_access_token:38 - User testuser logged in successfully
+2026-01-04 22:53:03 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.511s
+2026-01-04 22:53:03 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 22:53:03 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.016s
+2026-01-04 22:53:03 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:53:03 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:53:03 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:53:03 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:53:03 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:53:03 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:53:03 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:53:04 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:53:04 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.493s
+2026-01-04 22:53:04 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:53:04 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: testuser
+2026-01-04 22:53:04 | DEBUG    | app.routers.auth:login_for_access_token:38 - User testuser logged in successfully
+2026-01-04 22:53:04 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.508s
+2026-01-04 22:53:04 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 22:53:04 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:05 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:53:05 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:53:05 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:53:05 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:53:05 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:53:05 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:53:05 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:53:05 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:53:05 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.524s
+2026-01-04 22:53:05 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:53:05 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: testuser
+2026-01-04 22:53:06 | DEBUG    | app.routers.auth:login_for_access_token:38 - User testuser logged in successfully
+2026-01-04 22:53:06 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.555s
+2026-01-04 22:53:06 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 22:53:06 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:06 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:53:06 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:53:06 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:53:06 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:53:06 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:53:06 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:53:06 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:53:06 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:53:06 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.507s
+2026-01-04 22:53:06 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:53:06 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: testuser
+2026-01-04 22:53:07 | DEBUG    | app.routers.auth:login_for_access_token:38 - User testuser logged in successfully
+2026-01-04 22:53:07 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.462s
+2026-01-04 22:53:07 | INFO     | app.middleware:log_requests_middleware:9 - → DELETE /tasks/999 from testclient
+2026-01-04 22:53:07 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ DELETE /tasks/999 - Error: delete_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:07 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:53:07 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:53:07 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:53:07 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:53:07 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:53:07 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:53:07 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:53:08 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:53:08 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.545s
+2026-01-04 22:53:08 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:53:08 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: testuser
+2026-01-04 22:53:08 | DEBUG    | app.routers.auth:login_for_access_token:38 - User testuser logged in successfully
+2026-01-04 22:53:08 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.539s
+2026-01-04 22:53:08 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 22:53:08 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:09 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 22:53:09 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 22:53:09 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 22:53:09 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 22:53:09 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 22:53:09 | INFO     | app.routers.auth:register:14 - Registering new user: testuser
+2026-01-04 22:53:09 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 22:53:09 | DEBUG    | app.routers.auth:register:20 - User 1 registered successfully
+2026-01-04 22:53:09 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.556s
+2026-01-04 22:53:09 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 22:53:09 | INFO     | app.routers.auth:login_for_access_token:25 - Login attempt for user: testuser
+2026-01-04 22:53:10 | DEBUG    | app.routers.auth:login_for_access_token:38 - User testuser logged in successfully
+2026-01-04 22:53:10 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.526s
+2026-01-04 22:53:10 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 22:53:10 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:10 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...

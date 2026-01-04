@@ -42,14 +42,14 @@ def client(db_session):
 def auth_headers(client):
     user_data = {
         "username": "testuser",
-        "password": "testpassword123",
+        "password": "test123",
         "email": "test@example.com"
     }
     response = client.post("/auth/register", json=user_data)
     assert response.status_code == 200
     login_data = {
         "username": "testuser",
-        "password": "testpassword123"
+        "password": "test123"
     }
     response = client.post("/auth/token", data=login_data)
     assert response.status_code == 200

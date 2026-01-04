@@ -4,7 +4,7 @@ from fastapi import status
 def test_register_user(client):
     user_data = {
         "username": "newuser",
-        "password": "newpassword123",
+        "password": "new123",
         "email": "new@example.com",
         "full_name": "New User"
     }
@@ -22,7 +22,7 @@ def test_register_user(client):
 def test_register_duplicate_username(client):
     user_data = {
         "username": "duplicate",
-        "password": "password123"
+        "password": "pass123"
     }
     response = client.post("/auth/register", json=user_data)
     assert response.status_code == 200
@@ -33,12 +33,12 @@ def test_register_duplicate_username(client):
 def test_login_success(client):
     user_data = {
         "username": "loginuser",
-        "password": "loginpass123"
+        "password": "login123"
     }
     client.post("/auth/register", json=user_data)
     login_data = {
         "username": "loginuser",
-        "password": "loginpass123"
+        "password": "login123"
     }
     response = client.post("/auth/token", data=login_data)
     assert response.status_code == 200
@@ -49,12 +49,12 @@ def test_login_success(client):
 def test_login_wrong_password(client):
     user_data = {
         "username": "loginuser2",
-        "password": "correctpass"
+        "password": "correct123"
     }
     client.post("/auth/register", json=user_data)
     login_data = {
         "username": "loginuser2",
-        "password": "wrongpass"
+        "password": "wrong123"
     }
     response = client.post("/auth/token", data=login_data)
     assert response.status_code == 401

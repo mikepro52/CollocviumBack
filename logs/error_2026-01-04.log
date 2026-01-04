@@ -1,0 +1,95 @@
+2026-01-04 22:28:44 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.000s
+2026-01-04 22:28:45 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.018s
+2026-01-04 22:28:45 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.007s
+2026-01-04 22:28:46 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.018s
+2026-01-04 22:28:46 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/token - Error: login_for_access_token() missing 1 required positional argument: 'request' - Time: 0.004s
+2026-01-04 22:28:46 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.012s
+2026-01-04 22:28:48 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:28:49 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:28:49 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.017s
+2026-01-04 22:28:49 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:28:49 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.000s
+2026-01-04 22:28:50 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.000s
+2026-01-04 22:28:50 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.000s
+2026-01-04 22:28:50 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.000s
+2026-01-04 22:28:51 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:28:51 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.000s
+2026-01-04 22:28:51 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:48 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:48 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.046s
+2026-01-04 22:34:49 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:49 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555289.db'
+2026-01-04 22:34:49 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:49 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:49 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555289.db'
+2026-01-04 22:34:49 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.032s
+2026-01-04 22:34:50 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:50 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555290.db'
+2026-01-04 22:34:50 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:50 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:50 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555290.db'
+2026-01-04 22:34:51 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:51 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555291.db'
+2026-01-04 22:34:51 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:51 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555291.db'
+2026-01-04 22:34:51 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:53 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:53 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555293.db'
+2026-01-04 22:34:53 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:53 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555293.db'
+2026-01-04 22:34:53 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:53 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555293.db'
+2026-01-04 22:34:53 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:53 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555293.db'
+2026-01-04 22:34:53 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:53 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555293.db'
+2026-01-04 22:34:53 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.048s
+2026-01-04 22:34:54 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:54 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555294.db'
+2026-01-04 22:34:54 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:54 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555294.db'
+2026-01-04 22:34:54 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:55 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:55 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555295.db'
+2026-01-04 22:34:55 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:56 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:56 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555296.db'
+2026-01-04 22:34:56 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:56 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:56 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555296.db'
+2026-01-04 22:34:56 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.032s
+2026-01-04 22:34:57 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:57 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555297.db'
+2026-01-04 22:34:57 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:58 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:58 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555298.db'
+2026-01-04 22:34:58 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:58 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:58 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555298.db'
+2026-01-04 22:34:58 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:59 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:59 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555299.db'
+2026-01-04 22:34:59 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:34:59 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:34:59 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555299.db'
+2026-01-04 22:34:59 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:35:00 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:35:00 | CRITICAL | app.main:lifespan:29 - ❌ Failed to create database: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'todo.db' -> 'todo_backup_1767555300.db'
+2026-01-04 22:35:00 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.016s
+2026-01-04 22:35:53 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:40:19 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.102s
+2026-01-04 22:41:00 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:41:23 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /auth/register - Error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) - Time: 0.087s
+2026-01-04 22:43:10 | ERROR    | app.main:lifespan:17 - ❌ Database error: cannot access local variable 'engine' where it is not associated with a value
+2026-01-04 22:51:32 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.013s
+2026-01-04 22:52:56 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:52:57 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ GET /tasks/ - Error: read_tasks() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:52:59 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:00 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:01 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ GET /tasks/999 - Error: read_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:03 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.016s
+2026-01-04 22:53:04 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:06 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:07 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ DELETE /tasks/999 - Error: delete_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:08 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 22:53:10 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
