@@ -3,12 +3,12 @@ from sqlalchemy.orm import Session
 from typing import List, Optional
 import enum
 
-# Импортируем наши модули
+
 from app.database import engine, Base, get_db
 from app import models, schemas
 import app.crud as crud
 
-# Создаем таблицы в базе данных
+
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
@@ -20,11 +20,11 @@ app = FastAPI(
 )
 
 
-# ============ ЭНДПОИНТЫ ============
+
 
 @app.get("/", tags=["Информация"])
 def read_root():
-    """Корневой эндпоинт с информацией об API"""
+
     return {
         "message": "Добро пожаловать в To-Do List API!",
         "description": "REST API для управления списком задач с SQLite БД",
@@ -54,7 +54,7 @@ def health_check():
     }
 
 
-# ============ CRUD ОПЕРАЦИИ ============
+
 
 @app.get("/tasks", response_model=List[schemas.TaskResponse], tags=["Задачи"])
 def read_tasks(
@@ -62,12 +62,7 @@ def read_tasks(
         limit: int = 100,
         db: Session = Depends(get_db)
 ):
-    """
-    Получить список всех задач.
 
-    - **skip**: количество записей для пропуска (пагинация)
-    - **limit**: максимальное количество возвращаемых записей
-    """
     tasks = crud.get_tasks(db, skip=skip, limit=limit)
     return tasks
 
@@ -80,18 +75,7 @@ def create_task(
         task: schemas.TaskCreate,
         db: Session = Depends(get_db)
 ):
-    """
-    Создать новую задачу.
 
-    Пример тела запроса:
-    ```json
-    {
-        "title": "Купить молоко",
-        "description": "Обязательно 3.2% жирности",
-        "status": "todo"
-    }
-    ```
-    """
     return crud.create_task(db, task)
 
 
@@ -102,11 +86,7 @@ def read_task(
         task_id: int,
         db: Session = Depends(get_db)
 ):
-    """
-    Получить одну задачу по ID.
 
-    - **task_id**: ID задачи (целое число)
-    """
     db_task = crud.get_task(db, task_id=task_id)
     if db_task is None:
         raise HTTPException(
@@ -124,11 +104,7 @@ def update_task_full(
         task_update: schemas.TaskCreate,
         db: Session = Depends(get_db)
 ):
-    """
-    Полностью обновить задачу по ID (все поля).
 
-    - **task_id**: ID задачи для обновления
-    """
     db_task = crud.update_task(db, task_id, task_update)
     if db_task is None:
         raise HTTPException(
@@ -146,16 +122,7 @@ def update_task_partial(
         task_update: schemas.TaskUpdate,  # ← ЭТОГО ПАРАМЕТРА НЕТ!
         db: Session = Depends(get_db)
 ):
-    """
-    Частично обновить задачу по ID (только указанные поля).
 
-    Пример тела запроса (обновить только статус):
-    ```json
-    {
-        "status": "done"
-    }
-    ```
-    """
     db_task = crud.update_task(db, task_id, task_update)
     if db_task is None:
         raise HTTPException(
@@ -171,13 +138,7 @@ def delete_task(
         task_id: int,
         db: Session = Depends(get_db)
 ):
-    """
-    Удалить задачу по ID.
 
-    - **task_id**: ID задачи для удаления
-
-    Возвращает статус 204 No Content при успешном удалении.
-    """
     db_task = crud.delete_task(db, task_id)
     if db_task is None:
         raise HTTPException(
