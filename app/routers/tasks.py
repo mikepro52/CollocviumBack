@@ -6,13 +6,11 @@ from ..database import get_db
 from ..cache import cache
 from ..logger import log
 from ..auth import get_current_user
-from ..dependencies import rate_limiter_default
 
 router = APIRouter()
 
 
 @router.get("/", response_model=List[schemas.Task])
-@rate_limiter_default
 def read_tasks(
         skip: int = 0,
         limit: int = 100,
@@ -37,7 +35,6 @@ def read_tasks(
 
 
 @router.post("/", response_model=schemas.Task, status_code=201)
-@rate_limiter_default
 def create_task(
         task: schemas.TaskCreate,
         db: Session = Depends(get_db),
@@ -54,7 +51,6 @@ def create_task(
 
 
 @router.get("/{task_id}", response_model=schemas.Task)
-@rate_limiter_default
 def read_task(
         task_id: int,
         db: Session = Depends(get_db),
@@ -80,7 +76,6 @@ def read_task(
 
 
 @router.put("/{task_id}", response_model=schemas.Task)
-@rate_limiter_default
 def update_task(
         task_id: int,
         task: schemas.TaskUpdate,
@@ -104,7 +99,6 @@ def update_task(
 
 
 @router.patch("/{task_id}", response_model=schemas.Task)
-@rate_limiter_default
 def patch_task(
         task_id: int,
         task: schemas.TaskPatch,
@@ -128,7 +122,6 @@ def patch_task(
 
 
 @router.delete("/{task_id}", status_code=204)
-@rate_limiter_default
 def delete_task(
         task_id: int,
         db: Session = Depends(get_db),

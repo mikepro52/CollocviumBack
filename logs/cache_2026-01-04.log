@@ -225,3 +225,8 @@
 2026-01-04 22:53:06 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
 2026-01-04 22:53:07 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
 2026-01-04 22:53:09 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:05:09 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 23:10:27 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 23:14:05 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 23:15:07 | DEBUG    | app.cache:get:34 - Cache MISS: task_1
+2026-01-04 23:15:07 | DEBUG    | app.cache:set:21 - Cache SET: task_1 (size: 1/1000)

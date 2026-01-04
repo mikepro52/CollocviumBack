@@ -93,3 +93,4 @@
 2026-01-04 22:53:07 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ DELETE /tasks/999 - Error: delete_task() missing 1 required positional argument: 'request' - Time: 0.000s
 2026-01-04 22:53:08 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
 2026-01-04 22:53:10 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.000s
+2026-01-04 23:07:21 | ERROR    | app.middleware:log_requests_middleware:22 - ✗ POST /tasks/ - Error: create_task() missing 1 required positional argument: 'request' - Time: 0.030s
