@@ -987,3 +987,490 @@
 2026-01-04 23:15:07 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /tasks/1 - Status: 200 - Time: 0.051s
 2026-01-04 23:15:07 | DEBUG    | app.database:get_db:28 - Database session closed
 2026-01-04 23:16:46 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:17:54 | INFO     | app.logger:setup_logger:64 - ✅ Logger initialized successfully
+2026-01-04 23:17:54 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 23:17:54 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:54 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:17:54 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:17:54 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:17:54 | INFO     | app.routers.auth:register:15 - Registering new user: newuser
+2026-01-04 23:17:54 | DEBUG    | app.crud:create_user:84 - Creating user in database: newuser
+2026-01-04 23:17:55 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:17:55 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.739s
+2026-01-04 23:17:55 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:17:55 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:55 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:17:55 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:17:55 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:17:55 | INFO     | app.routers.auth:register:15 - Registering new user: duplicate
+2026-01-04 23:17:55 | DEBUG    | app.crud:create_user:84 - Creating user in database: duplicate
+2026-01-04 23:17:56 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:17:56 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.512s
+2026-01-04 23:17:56 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:17:56 | INFO     | app.routers.auth:register:15 - Registering new user: duplicate
+2026-01-04 23:17:56 | WARNING  | app.routers.auth:register:19 - Username duplicate already registered
+2026-01-04 23:17:56 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 400 - Time: 0.000s
+2026-01-04 23:17:56 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:17:56 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:56 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:17:56 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:17:56 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:17:56 | INFO     | app.routers.auth:register:15 - Registering new user: loginuser
+2026-01-04 23:17:56 | DEBUG    | app.crud:create_user:84 - Creating user in database: loginuser
+2026-01-04 23:17:56 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:17:56 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.485s
+2026-01-04 23:17:56 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:17:56 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: loginuser
+2026-01-04 23:17:57 | DEBUG    | app.routers.auth:login_for_access_token:45 - User loginuser logged in successfully
+2026-01-04 23:17:57 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.444s
+2026-01-04 23:17:57 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:17:57 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:57 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:17:57 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:17:57 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:17:57 | INFO     | app.routers.auth:register:15 - Registering new user: loginuser2
+2026-01-04 23:17:57 | DEBUG    | app.crud:create_user:84 - Creating user in database: loginuser2
+2026-01-04 23:17:57 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:17:57 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.447s
+2026-01-04 23:17:57 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:17:57 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: loginuser2
+2026-01-04 23:17:57 | WARNING  | app.routers.auth:login_for_access_token:33 - Failed login for user: loginuser2
+2026-01-04 23:17:57 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 401 - Time: 0.409s
+2026-01-04 23:17:57 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:17:58 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:58 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:17:58 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:17:58 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:17:58 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: nonexistent
+2026-01-04 23:17:58 | WARNING  | app.routers.auth:login_for_access_token:33 - Failed login for user: nonexistent
+2026-01-04 23:17:58 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 401 - Time: 0.018s
+2026-01-04 23:17:58 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:17:58 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:58 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:17:58 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:17:58 | INFO     | app.middleware:log_requests_middleware:9 - → GET /auth/me from testclient
+2026-01-04 23:17:58 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /auth/me - Status: 401 - Time: 0.000s
+2026-01-04 23:17:58 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:17:58 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:58 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:17:58 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:17:58 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:17:58 | INFO     | app.routers.auth:register:15 - Registering new user: testuser
+2026-01-04 23:17:58 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 23:17:58 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:17:58 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.494s
+2026-01-04 23:17:58 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:17:58 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: testuser
+2026-01-04 23:17:59 | DEBUG    | app.routers.auth:login_for_access_token:45 - User testuser logged in successfully
+2026-01-04 23:17:59 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.545s
+2026-01-04 23:17:59 | INFO     | app.middleware:log_requests_middleware:9 - → GET /auth/me from testclient
+2026-01-04 23:17:59 | DEBUG    | app.routers.auth:read_users_me:51 - Fetching current user: testuser
+2026-01-04 23:17:59 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /auth/me - Status: 200 - Time: 0.000s
+2026-01-04 23:17:59 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:17:59 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 23:17:59 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 23:17:59 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 23:17:59 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 23:17:59 | DEBUG    | app.cache:get:34 - Cache MISS: nonexistent
+2026-01-04 23:17:59 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=1s)
+2026-01-04 23:17:59 | DEBUG    | app.cache:set:21 - Cache SET: temp (size: 1/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:34 - Cache MISS: temp
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:delete:45 - Cache DELETE: key1
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:34 - Cache MISS: key1
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: task_1 (size: 1/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: task_2 (size: 2/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: user_1 (size: 3/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:delete_pattern:65 - Cache DELETE PATTERN: 'task_' - 2 keys deleted
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:34 - Cache MISS: task_1
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:34 - Cache MISS: task_2
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:30 - Cache HIT: user_1
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key0 (size: 1/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 2/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key2 (size: 3/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key3 (size: 4/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key4 (size: 5/10)
+2026-01-04 23:18:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 5 items removed
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=3, ttl=10s)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/3)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key2 (size: 2/3)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key3 (size: 3/3)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key4 (size: 3/3)
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:34 - Cache MISS: key2
+2026-01-04 23:18:00 | DEBUG    | app.cache:delete:45 - Cache DELETE: key1
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=100, ttl=300s)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: test (size: 1/100)
+2026-01-04 23:18:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:00 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:00 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:00 | INFO     | app.middleware:log_requests_middleware:9 - → GET /health/ from testclient
+2026-01-04 23:18:00 | INFO     | app.routers.health:health_check:13 - Health check requested
+2026-01-04 23:18:00 | DEBUG    | app.routers.health:health_check:18 - Database connection OK
+2026-01-04 23:18:00 | DEBUG    | app.routers.health:health_check:26 - Cache status: healthy
+2026-01-04 23:18:00 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /health/ - Status: 200 - Time: 0.016s
+2026-01-04 23:18:00 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:00 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:00 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:00 | INFO     | app.middleware:log_requests_middleware:9 - → GET /health/cache-stats from testclient
+2026-01-04 23:18:00 | INFO     | app.routers.health:get_cache_stats:46 - Cache statistics requested
+2026-01-04 23:18:00 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /health/cache-stats - Status: 200 - Time: 0.016s
+2026-01-04 23:18:00 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:00 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:00 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:00 | INFO     | app.middleware:log_requests_middleware:9 - → POST /health/cache-clear from testclient
+2026-01-04 23:18:00 | WARNING  | app.routers.health:clear_cache:57 - Cache clear requested
+2026-01-04 23:18:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:00 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /health/cache-clear - Status: 200 - Time: 0.016s
+2026-01-04 23:18:00 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:00 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:00 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:00 | INFO     | app.middleware:log_requests_middleware:9 - → GET /health/metrics from testclient
+2026-01-04 23:18:00 | INFO     | app.routers.health:get_metrics:68 - Metrics requested
+2026-01-04 23:18:00 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /health/metrics - Status: 200 - Time: 0.016s
+2026-01-04 23:18:00 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:01 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:01 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:01 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:01 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:18:01 | INFO     | app.routers.auth:register:15 - Registering new user: testuser
+2026-01-04 23:18:01 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 23:18:02 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:18:02 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 1.105s
+2026-01-04 23:18:02 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:18:02 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: testuser
+2026-01-04 23:18:03 | DEBUG    | app.routers.auth:login_for_access_token:45 - User testuser logged in successfully
+2026-01-04 23:18:03 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.558s
+2026-01-04 23:18:03 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:03 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Test Task
+2026-01-04 23:18:03 | DEBUG    | app.crud:create_task:20 - Creating task in database: Test Task
+2026-01-04 23:18:03 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 1
+2026-01-04 23:18:03 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.016s
+2026-01-04 23:18:03 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:03 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:03 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:03 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:03 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:03 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 401 - Time: 0.000s
+2026-01-04 23:18:03 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:03 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:03 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:03 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:03 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:18:03 | INFO     | app.routers.auth:register:15 - Registering new user: testuser
+2026-01-04 23:18:03 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 23:18:03 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:18:03 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.503s
+2026-01-04 23:18:03 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:18:03 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: testuser
+2026-01-04 23:18:04 | DEBUG    | app.routers.auth:login_for_access_token:45 - User testuser logged in successfully
+2026-01-04 23:18:04 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.508s
+2026-01-04 23:18:04 | INFO     | app.middleware:log_requests_middleware:9 - → GET /tasks/ from testclient
+2026-01-04 23:18:04 | INFO     | app.routers.tasks:read_tasks:21 - Fetching tasks, skip=0, limit=100, status=None
+2026-01-04 23:18:04 | DEBUG    | app.cache:get:34 - Cache MISS: tasks_0_100_None
+2026-01-04 23:18:04 | DEBUG    | app.cache:set:21 - Cache SET: tasks_0_100_None (size: 1/1000)
+2026-01-04 23:18:04 | DEBUG    | app.routers.tasks:read_tasks:33 - Tasks served from database: 0 tasks
+2026-01-04 23:18:04 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /tasks/ - Status: 200 - Time: 0.016s
+2026-01-04 23:18:04 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:04 | INFO     | app.cache:clear:76 - Cache CLEARED: 1 items removed
+2026-01-04 23:18:04 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:04 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:04 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:18:04 | INFO     | app.routers.auth:register:15 - Registering new user: testuser
+2026-01-04 23:18:04 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 23:18:04 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:18:04 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.524s
+2026-01-04 23:18:04 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:18:04 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: testuser
+2026-01-04 23:18:05 | DEBUG    | app.routers.auth:login_for_access_token:45 - User testuser logged in successfully
+2026-01-04 23:18:05 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.461s
+2026-01-04 23:18:05 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:05 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 1
+2026-01-04 23:18:05 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 1
+2026-01-04 23:18:05 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 1
+2026-01-04 23:18:05 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.000s
+2026-01-04 23:18:05 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:05 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 2
+2026-01-04 23:18:05 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 2
+2026-01-04 23:18:05 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 2
+2026-01-04 23:18:05 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.016s
+2026-01-04 23:18:05 | INFO     | app.middleware:log_requests_middleware:9 - → GET /tasks/ from testclient
+2026-01-04 23:18:05 | INFO     | app.routers.tasks:read_tasks:21 - Fetching tasks, skip=0, limit=100, status=None
+2026-01-04 23:18:05 | DEBUG    | app.cache:get:34 - Cache MISS: tasks_0_100_None
+2026-01-04 23:18:05 | DEBUG    | app.cache:set:21 - Cache SET: tasks_0_100_None (size: 1/1000)
+2026-01-04 23:18:05 | DEBUG    | app.routers.tasks:read_tasks:33 - Tasks served from database: 2 tasks
+2026-01-04 23:18:05 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /tasks/ - Status: 200 - Time: 0.000s
+2026-01-04 23:18:05 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:05 | INFO     | app.cache:clear:76 - Cache CLEARED: 1 items removed
+2026-01-04 23:18:05 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:05 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:05 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:18:05 | INFO     | app.routers.auth:register:15 - Registering new user: testuser
+2026-01-04 23:18:05 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 23:18:05 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:18:05 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.493s
+2026-01-04 23:18:05 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:18:05 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: testuser
+2026-01-04 23:18:06 | DEBUG    | app.routers.auth:login_for_access_token:45 - User testuser logged in successfully
+2026-01-04 23:18:06 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.444s
+2026-01-04 23:18:06 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:06 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Get Task
+2026-01-04 23:18:06 | DEBUG    | app.crud:create_task:20 - Creating task in database: Get Task
+2026-01-04 23:18:06 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 1
+2026-01-04 23:18:06 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.016s
+2026-01-04 23:18:06 | INFO     | app.middleware:log_requests_middleware:9 - → GET /tasks/1 from testclient
+2026-01-04 23:18:06 | INFO     | app.routers.tasks:read_task:59 - Fetching task with id: 1
+2026-01-04 23:18:06 | DEBUG    | app.cache:get:34 - Cache MISS: task_1
+2026-01-04 23:18:06 | DEBUG    | app.cache:set:21 - Cache SET: task_1 (size: 1/1000)
+2026-01-04 23:18:06 | DEBUG    | app.routers.tasks:read_task:74 - Task 1 served from database
+2026-01-04 23:18:06 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /tasks/1 - Status: 200 - Time: 0.017s
+2026-01-04 23:18:06 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:06 | INFO     | app.cache:clear:76 - Cache CLEARED: 1 items removed
+2026-01-04 23:18:06 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:06 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:06 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:18:06 | INFO     | app.routers.auth:register:15 - Registering new user: testuser
+2026-01-04 23:18:06 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 23:18:06 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:18:06 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.492s
+2026-01-04 23:18:06 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:18:06 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: testuser
+2026-01-04 23:18:07 | DEBUG    | app.routers.auth:login_for_access_token:45 - User testuser logged in successfully
+2026-01-04 23:18:07 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.460s
+2026-01-04 23:18:07 | INFO     | app.middleware:log_requests_middleware:9 - → GET /tasks/999 from testclient
+2026-01-04 23:18:07 | INFO     | app.routers.tasks:read_task:59 - Fetching task with id: 999
+2026-01-04 23:18:07 | DEBUG    | app.cache:get:34 - Cache MISS: task_999
+2026-01-04 23:18:07 | WARNING  | app.routers.tasks:read_task:68 - Task with id 999 not found
+2026-01-04 23:18:07 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /tasks/999 - Status: 404 - Time: 0.016s
+2026-01-04 23:18:07 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:07 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:07 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:07 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:07 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:18:07 | INFO     | app.routers.auth:register:15 - Registering new user: testuser
+2026-01-04 23:18:07 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 23:18:07 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:18:07 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.460s
+2026-01-04 23:18:07 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:18:07 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: testuser
+2026-01-04 23:18:08 | DEBUG    | app.routers.auth:login_for_access_token:45 - User testuser logged in successfully
+2026-01-04 23:18:08 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.412s
+2026-01-04 23:18:08 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:08 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Original
+2026-01-04 23:18:08 | DEBUG    | app.crud:create_task:20 - Creating task in database: Original
+2026-01-04 23:18:08 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 1
+2026-01-04 23:18:08 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.016s
+2026-01-04 23:18:08 | INFO     | app.middleware:log_requests_middleware:9 - → PUT /tasks/1 from testclient
+2026-01-04 23:18:08 | INFO     | app.routers.tasks:update_task:85 - Updating task 1
+2026-01-04 23:18:08 | DEBUG    | app.crud:update_task:29 - Updating task 1 in database
+2026-01-04 23:18:08 | DEBUG    | app.cache:set:21 - Cache SET: task_1 (size: 1/1000)
+2026-01-04 23:18:08 | DEBUG    | app.routers.tasks:update_task:97 - Task 1 updated
+2026-01-04 23:18:08 | INFO     | app.middleware:log_requests_middleware:15 - ← PUT /tasks/1 - Status: 200 - Time: 0.016s
+2026-01-04 23:18:08 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:08 | INFO     | app.cache:clear:76 - Cache CLEARED: 1 items removed
+2026-01-04 23:18:08 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:08 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:08 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:18:08 | INFO     | app.routers.auth:register:15 - Registering new user: testuser
+2026-01-04 23:18:08 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 23:18:08 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:18:08 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.478s
+2026-01-04 23:18:08 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:18:08 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: testuser
+2026-01-04 23:18:09 | DEBUG    | app.routers.auth:login_for_access_token:45 - User testuser logged in successfully
+2026-01-04 23:18:09 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.444s
+2026-01-04 23:18:09 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:09 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Original
+2026-01-04 23:18:09 | DEBUG    | app.crud:create_task:20 - Creating task in database: Original
+2026-01-04 23:18:09 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 1
+2026-01-04 23:18:09 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.016s
+2026-01-04 23:18:09 | INFO     | app.middleware:log_requests_middleware:9 - → PATCH /tasks/1 from testclient
+2026-01-04 23:18:09 | INFO     | app.routers.tasks:patch_task:108 - Patching task 1
+2026-01-04 23:18:09 | DEBUG    | app.crud:patch_task:45 - Patching task 1 in database
+2026-01-04 23:18:09 | DEBUG    | app.cache:set:21 - Cache SET: task_1 (size: 1/1000)
+2026-01-04 23:18:09 | DEBUG    | app.routers.tasks:patch_task:120 - Task 1 patched
+2026-01-04 23:18:09 | INFO     | app.middleware:log_requests_middleware:15 - ← PATCH /tasks/1 - Status: 200 - Time: 0.016s
+2026-01-04 23:18:09 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:09 | INFO     | app.cache:clear:76 - Cache CLEARED: 1 items removed
+2026-01-04 23:18:09 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:09 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:09 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:18:09 | INFO     | app.routers.auth:register:15 - Registering new user: testuser
+2026-01-04 23:18:09 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 23:18:09 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:18:09 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.525s
+2026-01-04 23:18:09 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:18:09 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: testuser
+2026-01-04 23:18:10 | DEBUG    | app.routers.auth:login_for_access_token:45 - User testuser logged in successfully
+2026-01-04 23:18:10 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.555s
+2026-01-04 23:18:10 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:10 | INFO     | app.routers.tasks:create_task:43 - Creating new task: To Delete
+2026-01-04 23:18:10 | DEBUG    | app.crud:create_task:20 - Creating task in database: To Delete
+2026-01-04 23:18:10 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 1
+2026-01-04 23:18:10 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.000s
+2026-01-04 23:18:10 | INFO     | app.middleware:log_requests_middleware:9 - → DELETE /tasks/1 from testclient
+2026-01-04 23:18:10 | INFO     | app.routers.tasks:delete_task:130 - Deleting task 1
+2026-01-04 23:18:10 | DEBUG    | app.crud:delete_task:61 - Deleting task 1 from database
+2026-01-04 23:18:10 | DEBUG    | app.routers.tasks:delete_task:142 - Task 1 deleted
+2026-01-04 23:18:10 | INFO     | app.middleware:log_requests_middleware:15 - ← DELETE /tasks/1 - Status: 204 - Time: 0.016s
+2026-01-04 23:18:10 | INFO     | app.middleware:log_requests_middleware:9 - → GET /tasks/1 from testclient
+2026-01-04 23:18:10 | INFO     | app.routers.tasks:read_task:59 - Fetching task with id: 1
+2026-01-04 23:18:10 | DEBUG    | app.cache:get:34 - Cache MISS: task_1
+2026-01-04 23:18:10 | WARNING  | app.routers.tasks:read_task:68 - Task with id 1 not found
+2026-01-04 23:18:10 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /tasks/1 - Status: 404 - Time: 0.000s
+2026-01-04 23:18:10 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:10 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:10 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:10 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:10 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:18:10 | INFO     | app.routers.auth:register:15 - Registering new user: testuser
+2026-01-04 23:18:10 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 23:18:10 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:18:10 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.493s
+2026-01-04 23:18:10 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:18:10 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: testuser
+2026-01-04 23:18:11 | DEBUG    | app.routers.auth:login_for_access_token:45 - User testuser logged in successfully
+2026-01-04 23:18:11 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.491s
+2026-01-04 23:18:11 | INFO     | app.middleware:log_requests_middleware:9 - → DELETE /tasks/999 from testclient
+2026-01-04 23:18:11 | INFO     | app.routers.tasks:delete_task:130 - Deleting task 999
+2026-01-04 23:18:11 | WARNING  | app.routers.tasks:delete_task:134 - Task with id 999 not found for deletion
+2026-01-04 23:18:11 | INFO     | app.middleware:log_requests_middleware:15 - ← DELETE /tasks/999 - Status: 404 - Time: 0.005s
+2026-01-04 23:18:11 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:11 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:11 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:11 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:11 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:18:11 | INFO     | app.routers.auth:register:15 - Registering new user: testuser
+2026-01-04 23:18:11 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 23:18:11 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:18:11 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.503s
+2026-01-04 23:18:11 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:18:11 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: testuser
+2026-01-04 23:18:12 | DEBUG    | app.routers.auth:login_for_access_token:45 - User testuser logged in successfully
+2026-01-04 23:18:12 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.454s
+2026-01-04 23:18:12 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:12 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 1
+2026-01-04 23:18:12 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 1
+2026-01-04 23:18:12 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 1
+2026-01-04 23:18:12 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.006s
+2026-01-04 23:18:12 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:12 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 2
+2026-01-04 23:18:12 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 2
+2026-01-04 23:18:12 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 2
+2026-01-04 23:18:12 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.010s
+2026-01-04 23:18:12 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:12 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 3
+2026-01-04 23:18:12 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 3
+2026-01-04 23:18:12 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 3
+2026-01-04 23:18:12 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.010s
+2026-01-04 23:18:12 | INFO     | app.middleware:log_requests_middleware:9 - → GET /tasks/ from testclient
+2026-01-04 23:18:12 | INFO     | app.routers.tasks:read_tasks:21 - Fetching tasks, skip=0, limit=100, status=todo
+2026-01-04 23:18:12 | DEBUG    | app.cache:get:34 - Cache MISS: tasks_0_100_todo
+2026-01-04 23:18:12 | DEBUG    | app.cache:set:21 - Cache SET: tasks_0_100_todo (size: 1/1000)
+2026-01-04 23:18:12 | DEBUG    | app.routers.tasks:read_tasks:33 - Tasks served from database: 2 tasks
+2026-01-04 23:18:12 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /tasks/ - Status: 200 - Time: 0.006s
+2026-01-04 23:18:12 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...
+2026-01-04 23:18:12 | INFO     | app.cache:clear:76 - Cache CLEARED: 1 items removed
+2026-01-04 23:18:12 | INFO     | app.main:lifespan:12 - 🚀 Application starting up...
+2026-01-04 23:18:12 | INFO     | app.main:lifespan:15 - ✅ Database tables created successfully
+2026-01-04 23:18:12 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/register from testclient
+2026-01-04 23:18:12 | INFO     | app.routers.auth:register:15 - Registering new user: testuser
+2026-01-04 23:18:12 | DEBUG    | app.crud:create_user:84 - Creating user in database: testuser
+2026-01-04 23:18:12 | DEBUG    | app.routers.auth:register:23 - User 1 registered successfully
+2026-01-04 23:18:12 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/register - Status: 200 - Time: 0.507s
+2026-01-04 23:18:12 | INFO     | app.middleware:log_requests_middleware:9 - → POST /auth/token from testclient
+2026-01-04 23:18:12 | INFO     | app.routers.auth:login_for_access_token:29 - Login attempt for user: testuser
+2026-01-04 23:18:13 | DEBUG    | app.routers.auth:login_for_access_token:45 - User testuser logged in successfully
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /auth/token - Status: 200 - Time: 0.444s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 0
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 0
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 1
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.003s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 1
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 1
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 2
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.017s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 2
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 2
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 3
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.009s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 3
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 3
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 4
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.010s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 4
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 4
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 5
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.012s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 5
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 5
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 6
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.009s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 6
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 6
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 7
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.012s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 7
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 7
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 8
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.008s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 8
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 8
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 9
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.005s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 9
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 9
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 10
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.010s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 10
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 10
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 11
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.010s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 11
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 11
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 12
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.005s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 12
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 12
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 13
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.011s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 13
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 13
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 14
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.009s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → POST /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:create_task:43 - Creating new task: Task 14
+2026-01-04 23:18:13 | DEBUG    | app.crud:create_task:20 - Creating task in database: Task 14
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:create_task:48 - Task created with id: 15
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /tasks/ - Status: 201 - Time: 0.004s
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:9 - → GET /tasks/ from testclient
+2026-01-04 23:18:13 | INFO     | app.routers.tasks:read_tasks:21 - Fetching tasks, skip=5, limit=5, status=None
+2026-01-04 23:18:13 | DEBUG    | app.cache:get:34 - Cache MISS: tasks_5_5_None
+2026-01-04 23:18:13 | DEBUG    | app.cache:set:21 - Cache SET: tasks_5_5_None (size: 1/1000)
+2026-01-04 23:18:13 | DEBUG    | app.routers.tasks:read_tasks:33 - Tasks served from database: 5 tasks
+2026-01-04 23:18:13 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /tasks/ - Status: 200 - Time: 0.013s
+2026-01-04 23:18:13 | INFO     | app.main:lifespan:31 - 🛑 Application shutting down...

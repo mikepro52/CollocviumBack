@@ -230,3 +230,90 @@
 2026-01-04 23:14:05 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
 2026-01-04 23:15:07 | DEBUG    | app.cache:get:34 - Cache MISS: task_1
 2026-01-04 23:15:07 | DEBUG    | app.cache:set:21 - Cache SET: task_1 (size: 1/1000)
+2026-01-04 23:17:54 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 23:17:54 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:55 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:56 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:57 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:58 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:58 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:58 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:17:59 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 23:17:59 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 23:17:59 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 23:17:59 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 23:17:59 | DEBUG    | app.cache:get:34 - Cache MISS: nonexistent
+2026-01-04 23:17:59 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=1s)
+2026-01-04 23:17:59 | DEBUG    | app.cache:set:21 - Cache SET: temp (size: 1/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:34 - Cache MISS: temp
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:delete:45 - Cache DELETE: key1
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:34 - Cache MISS: key1
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: task_1 (size: 1/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: task_2 (size: 2/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: user_1 (size: 3/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:delete_pattern:65 - Cache DELETE PATTERN: 'task_' - 2 keys deleted
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:34 - Cache MISS: task_1
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:34 - Cache MISS: task_2
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:30 - Cache HIT: user_1
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key0 (size: 1/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 2/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key2 (size: 3/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key3 (size: 4/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key4 (size: 5/10)
+2026-01-04 23:18:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 5 items removed
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=3, ttl=10s)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/3)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key2 (size: 2/3)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key3 (size: 3/3)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key4 (size: 3/3)
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=10, ttl=2s)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: key1 (size: 1/10)
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:30 - Cache HIT: key1
+2026-01-04 23:18:00 | DEBUG    | app.cache:get:34 - Cache MISS: key2
+2026-01-04 23:18:00 | DEBUG    | app.cache:delete:45 - Cache DELETE: key1
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=1000, ttl=300s)
+2026-01-04 23:18:00 | INFO     | app.cache:__init__:15 - ✅ In-memory cache initialized (maxsize=100, ttl=300s)
+2026-01-04 23:18:00 | DEBUG    | app.cache:set:21 - Cache SET: test (size: 1/100)
+2026-01-04 23:18:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:00 | DEBUG    | app.routers.health:health_check:26 - Cache status: healthy
+2026-01-04 23:18:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:00 | INFO     | app.middleware:log_requests_middleware:9 - → GET /health/cache-stats from testclient
+2026-01-04 23:18:00 | INFO     | app.routers.health:get_cache_stats:46 - Cache statistics requested
+2026-01-04 23:18:00 | INFO     | app.middleware:log_requests_middleware:15 - ← GET /health/cache-stats - Status: 200 - Time: 0.016s
+2026-01-04 23:18:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:00 | INFO     | app.middleware:log_requests_middleware:9 - → POST /health/cache-clear from testclient
+2026-01-04 23:18:00 | WARNING  | app.routers.health:clear_cache:57 - Cache clear requested
+2026-01-04 23:18:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:00 | INFO     | app.middleware:log_requests_middleware:15 - ← POST /health/cache-clear - Status: 200 - Time: 0.016s
+2026-01-04 23:18:00 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:01 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:03 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:03 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:04 | DEBUG    | app.cache:get:34 - Cache MISS: tasks_0_100_None
+2026-01-04 23:18:04 | DEBUG    | app.cache:set:21 - Cache SET: tasks_0_100_None (size: 1/1000)
+2026-01-04 23:18:04 | INFO     | app.cache:clear:76 - Cache CLEARED: 1 items removed
+2026-01-04 23:18:05 | DEBUG    | app.cache:get:34 - Cache MISS: tasks_0_100_None
+2026-01-04 23:18:05 | DEBUG    | app.cache:set:21 - Cache SET: tasks_0_100_None (size: 1/1000)
+2026-01-04 23:18:05 | INFO     | app.cache:clear:76 - Cache CLEARED: 1 items removed
+2026-01-04 23:18:06 | DEBUG    | app.cache:get:34 - Cache MISS: task_1
+2026-01-04 23:18:06 | DEBUG    | app.cache:set:21 - Cache SET: task_1 (size: 1/1000)
+2026-01-04 23:18:06 | INFO     | app.cache:clear:76 - Cache CLEARED: 1 items removed
+2026-01-04 23:18:07 | DEBUG    | app.cache:get:34 - Cache MISS: task_999
+2026-01-04 23:18:07 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:08 | DEBUG    | app.cache:set:21 - Cache SET: task_1 (size: 1/1000)
+2026-01-04 23:18:08 | INFO     | app.cache:clear:76 - Cache CLEARED: 1 items removed
+2026-01-04 23:18:09 | DEBUG    | app.cache:set:21 - Cache SET: task_1 (size: 1/1000)
+2026-01-04 23:18:09 | INFO     | app.cache:clear:76 - Cache CLEARED: 1 items removed
+2026-01-04 23:18:10 | DEBUG    | app.cache:get:34 - Cache MISS: task_1
+2026-01-04 23:18:10 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:11 | INFO     | app.cache:clear:76 - Cache CLEARED: 0 items removed
+2026-01-04 23:18:12 | DEBUG    | app.cache:get:34 - Cache MISS: tasks_0_100_todo
+2026-01-04 23:18:12 | DEBUG    | app.cache:set:21 - Cache SET: tasks_0_100_todo (size: 1/1000)
+2026-01-04 23:18:12 | INFO     | app.cache:clear:76 - Cache CLEARED: 1 items removed
+2026-01-04 23:18:13 | DEBUG    | app.cache:get:34 - Cache MISS: tasks_5_5_None
+2026-01-04 23:18:13 | DEBUG    | app.cache:set:21 - Cache SET: tasks_5_5_None (size: 1/1000)
